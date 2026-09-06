@@ -1,6 +1,7 @@
 <div align="center">
   
-  <h1>Hi 👋, I'm Md Moeen Uddin</h1>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=200&section=header&text=Hi%20there,%20I'm%20Moeen%20Uddin!%20👋&fontSize=40&fontAlignY=35&animation=twinkling" width="100%" />
+
   <h3>PHP & Laravel Backend Developer | REST API Specialist | Backend Engineer</h3>
 
   <p>
@@ -20,7 +21,7 @@
 
 </div>
 
-<br/>
+---
 
 ## 👨‍💻 About Me
 
@@ -31,7 +32,7 @@ I specialize in designing and developing backend systems that support real-world
 - 🌱 **Currently Learning:** Advanced Laravel Architecture, Design Patterns, and Backend Performance Engineering.
 - 🤝 **Open for:** Collaborations with developers, teams, and businesses on interesting technology projects.
 
-<br/>
+---
 
 ## 🛠️ Technology Stack
 
@@ -50,7 +51,7 @@ I specialize in designing and developing backend systems that support real-world
 
 </div>
 
-<br/>
+---
 
 ## 🧠 Core Expertise & What I Build
 
@@ -61,15 +62,15 @@ I specialize in designing and developing backend systems that support real-world
       <ul>
         <li>MVC Architecture & Eloquent ORM</li>
         <li>Authentication & Authorization</li>
-        <li>Middleware, Validation & Form Requests</li>
+        <li>Middleware & Form Requests</li>
         <li>Queues & Background Jobs</li>
       </ul>
     </td>
     <td valign="top" width="50%">
       <h3>🔌 API Engineering</h3>
       <ul>
-        <li>REST API Development & Authentication</li>
-        <li>Third-Party & Payment Gateway Integration</li>
+        <li>REST API Development</li>
+        <li>Third-Party & Payment Integrations</li>
         <li>API Data Processing & Debugging</li>
         <li>Backend Service Architecture</li>
       </ul>
@@ -80,22 +81,22 @@ I specialize in designing and developing backend systems that support real-world
       <h3>🗄️ Database Management</h3>
       <ul>
         <li>MySQL Database Design</li>
-        <li>Query Optimization & Data Validation</li>
+        <li>Query Optimization</li>
         <li>Complex Eloquent Relationships</li>
       </ul>
     </td>
     <td valign="top" width="50%">
       <h3>⚡ Application Engineering</h3>
       <ul>
-        <li>Performance Optimization & Bug Fixing</li>
-        <li>Code Refactoring & Security Improvements</li>
-        <li>Maintainable & Scalable Code Writing</li>
+        <li>Performance Optimization</li>
+        <li>Code Refactoring & Security</li>
+        <li>Maintainable & Scalable Code</li>
       </ul>
     </td>
   </tr>
 </table>
 
-<br/>
+---
 
 ## 🔐 Engineering Principles
 
@@ -108,9 +109,7 @@ class SoftwareEngineer {
         'Clean & Maintainable Code',
         'Simple Over Complicated',
         'Performance Matters',
-        'Reusable Solutions',
-        'Scalable Architecture',
-        'Continuous Learning',
+        'Scalable Architecture'
     ];
     
     public function deliverValue(): string {
