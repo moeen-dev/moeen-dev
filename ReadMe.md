@@ -53,6 +53,12 @@ I specialize in designing and developing backend systems that support real-world
 
 ---
 
+## 🏆 GitHub Achievements & Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=moeen-dev&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
+</div>
+
 ## 🧠 Core Expertise & What I Build
 
 <table>
