@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/mdmoeenuddinn"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://facebook.com/mdmoeenuddinn"><img src="./assets/btn-facebook.svg" height="44" alt="Facebook" /></a>&nbsp;
-  <a href="https://instagram.com/mdmoeenuddinn"><img src="./assets/btn-instagram.svg" height="44" alt="Instagram" /></a>&nbsp;
-  <a href="https://youtube.com/@mdmoeenuddinn"><img src="./assets/btn-youtube.svg" height="44" alt="YouTube" /></a>&nbsp;
-  <a href="https://xentique.com"><img src="./assets/btn-website.svg" height="44" alt="Website: xentique.com" /></a>
+  <a href="https://linkedin.com/in/mdmoeenuddinn"><img src="./assets/btn-linkedin.svg" height="38" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://facebook.com/mdmoeenuddinn"><img src="./assets/btn-facebook.svg" height="38" alt="Facebook" /></a>&nbsp;
+  <a href="https://instagram.com/mdmoeenuddinn"><img src="./assets/btn-instagram.svg" height="38" alt="Instagram" /></a>&nbsp;
+  <a href="https://youtube.com/@mdmoeenuddinn"><img src="./assets/btn-youtube.svg" height="38" alt="YouTube" /></a>&nbsp;
+  <a href="https://xentique.com"><img src="./assets/btn-website.svg" height="38" alt="Website: xentique.com" /></a>
 </p>
 
 <p align="center">
