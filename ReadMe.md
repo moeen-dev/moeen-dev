@@ -1,81 +1,98 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:1cb5e0&height=220&section=header&text=Moeen%20Uddin&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=PHP%20%26%20Laravel%20Backend%20Developer&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Moeen Uddin" />
-
-<a href="https://github.com/moeen-dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=620&lines=Backend+Engineer+%7C+REST+API+Specialist;Building+secure%2C+scalable+web+applications;Clean+code.+Practical+architecture.+Reliable+solutions." alt="Typing SVG" />
-</a>
-
-<p>
-  <a href="https://linkedin.com/in/mdmoeenuddinn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/moeen-dev"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://facebook.com/mdmoeenuddinn"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
-  <a href="https://youtube.com/@mdmoeenuddinn"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Md Moeen Uddin — PHP & Laravel Backend Developer" />
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=moeen-dev&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
-<img src="https://img.shields.io/badge/Experience-3%2B%20Years-0e75b6?style=flat-square" alt="Experience" />
-<img src="https://img.shields.io/badge/Open%20to-Collaborate-2ea44f?style=flat-square" alt="Open to collaborate" />
+<p align="center">
+  <a href="https://linkedin.com/in/mdmoeenuddinn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://facebook.com/mdmoeenuddinn"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://instagram.com/mdmoeenuddinn"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://youtube.com/@mdmoeenuddinn"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://moeen-dev.github.io/profile-card"><img src="https://img.shields.io/badge/Profile%20Card-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Profile Card" /></a>
+</p>
 
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=moeen-dev&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Location-Bangladesh-0e75b6?style=flat-square" alt="Location: Bangladesh" />
+  <img src="https://img.shields.io/badge/Experience-3%2B%20Years-0e75b6?style=flat-square" alt="Experience: 3+ years" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-2ea44f?style=flat-square" alt="Open to collaborate" />
+</p>
 
----
+<br />
 
 ## 👨‍💻 About Me
 
-<img align="right" width="360" src="https://github-readme-stats.vercel.app/api?username=moeen-dev&show_icons=true&hide_border=true&theme=transparent&title_color=0e75b6&icon_color=0e75b6&text_color=7a7a7a&count_private=true" alt="GitHub Stats" />
+I design and build **backend systems that power real-world applications and business workflows**. With **3+ years of hands-on experience**, I work across the complete backend lifecycle — from database design and API architecture to authentication, integrations, optimization and deployment-ready code.
 
-I design and build **backend systems that power real-world applications and business workflows**. With **3+ years of hands-on experience**, I work across the complete backend lifecycle — from database design and API architecture to authentication, integrations, optimization, and deployment-ready code.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      🏗️ <b>Focus</b><br />
+      Backend Architecture, REST APIs, Payment Integrations &amp; Database Engineering
+    </td>
+    <td width="50%" valign="top">
+      🌱 <b>Currently Learning</b><br />
+      Advanced Laravel Architecture, Design Patterns &amp; Backend Performance Engineering
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      💡 <b>Motto</b><br />
+      Clean code. Practical architecture. Reliable solutions.
+    </td>
+    <td width="50%" valign="top">
+      🤝 <b>Open For</b><br />
+      Collaborations with developers, teams and businesses on interesting technology projects
+    </td>
+  </tr>
+</table>
 
-- 🏗️ **Focus:** Backend Architecture, REST APIs, Payment Integrations & Database Engineering
-- 💡 **Motto:** Clean code. Practical architecture. Reliable solutions.
-- 🌱 **Currently Learning:** Advanced Laravel Architecture, Design Patterns & Backend Performance Engineering
-- 🤝 **Open for:** Collaborations with developers, teams and businesses on interesting projects
-
-<br clear="right" />
-
----
+<br />
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+<table>
+  <tr>
+    <td width="200"><b>Backend &amp; Database</b></td>
+    <td><img src="https://skillicons.dev/icons?i=php,laravel,mysql&perline=8" alt="PHP, Laravel, MySQL" /></td>
+  </tr>
+  <tr>
+    <td width="200"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,js,jquery,bootstrap&perline=8" alt="HTML, CSS, JavaScript, jQuery, Bootstrap" /></td>
+  </tr>
+  <tr>
+    <td width="200"><b>Tools &amp; Version Control</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,postman&perline=8" alt="Git, GitHub, VS Code, Postman" /></td>
+  </tr>
+</table>
 
-| Category | Technologies |
-|:--|:--|
-| **Backend & Database** | <img src="https://skillicons.dev/icons?i=php,laravel,mysql" alt="PHP, Laravel, MySQL" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,jquery,bootstrap" alt="HTML, CSS, JavaScript, jQuery, Bootstrap" /> |
-| **Tools & Version Control** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code, Postman" /> |
-
-</div>
-
----
+<br />
 
 ## 🧠 Core Expertise
 
 <table>
   <tr>
     <td valign="top" width="50%">
-      <h3>🐘 PHP & Laravel</h3>
+      <h4>🐘 PHP &amp; Laravel</h4>
       <ul>
-        <li>MVC Architecture & Eloquent ORM</li>
-        <li>Authentication & Authorization</li>
-        <li>Middleware & Form Requests</li>
-        <li>Queues & Background Jobs</li>
+        <li>MVC Architecture &amp; Eloquent ORM</li>
+        <li>Authentication &amp; Authorization</li>
+        <li>Middleware &amp; Form Requests</li>
+        <li>Queues &amp; Background Jobs</li>
       </ul>
     </td>
     <td valign="top" width="50%">
-      <h3>🔌 API Engineering</h3>
+      <h4>🔌 API Engineering</h4>
       <ul>
         <li>REST API Development</li>
-        <li>Third-Party & Payment Integrations</li>
-        <li>API Data Processing & Debugging</li>
+        <li>Third-Party &amp; Payment Integrations</li>
+        <li>API Data Processing &amp; Debugging</li>
         <li>Backend Service Architecture</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <h3>🗄️ Database Management</h3>
+      <h4>🗄️ Database Management</h4>
       <ul>
         <li>MySQL Database Design</li>
         <li>Query Optimization</li>
@@ -83,47 +100,70 @@ I design and build **backend systems that power real-world applications and busi
       </ul>
     </td>
     <td valign="top" width="50%">
-      <h3>⚡ Application Engineering</h3>
+      <h4>⚡ Application Engineering</h4>
       <ul>
         <li>Performance Optimization</li>
-        <li>Code Refactoring & Security</li>
-        <li>Maintainable & Scalable Code</li>
+        <li>Code Refactoring &amp; Security</li>
+        <li>Maintainable &amp; Scalable Code</li>
       </ul>
     </td>
   </tr>
 </table>
 
----
+<br />
 
 ## 🚀 Featured Projects
 
-<div align="center">
-  <a href="https://github.com/moeen-dev/restaurent-pos"><img src="https://github-readme-stats.vercel.app/api/pin/?username=moeen-dev&repo=restaurent-pos&hide_border=true&theme=transparent&title_color=0e75b6&icon_color=0e75b6&text_color=7a7a7a" alt="restaurent-pos" /></a>
-  <a href="https://github.com/moeen-dev/jwt-api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=moeen-dev&repo=jwt-api&hide_border=true&theme=transparent&title_color=0e75b6&icon_color=0e75b6&text_color=7a7a7a" alt="jwt-api" /></a>
-  <a href="https://github.com/moeen-dev/chat-realtime"><img src="https://github-readme-stats.vercel.app/api/pin/?username=moeen-dev&repo=chat-realtime&hide_border=true&theme=transparent&title_color=0e75b6&icon_color=0e75b6&text_color=7a7a7a" alt="chat-realtime" /></a>
-  <a href="https://github.com/moeen-dev/hotelsalbanian"><img src="https://github-readme-stats.vercel.app/api/pin/?username=moeen-dev&repo=hotelsalbanian&hide_border=true&theme=transparent&title_color=0e75b6&icon_color=0e75b6&text_color=7a7a7a" alt="hotelsalbanian" /></a>
-</div>
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h4><a href="https://github.com/moeen-dev/restaurent-pos">🍽️ Restaurant POS SaaS</a></h4>
+      <p>Multi-tenant web application that lets restaurants, cafes and fast-food shops manage orders, menu items, inventory, staff and sales reports.</p>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/Multi--Tenant-0e75b6?style=flat-square" alt="Multi-Tenant" />
+    </td>
+    <td valign="top" width="50%">
+      <h4><a href="https://github.com/moeen-dev/jwt-api">🔐 JWT Auth API</a></h4>
+      <p>REST API project with secure token-based authentication using JSON Web Tokens.</p>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+      <img src="https://img.shields.io/badge/REST%20API-0e75b6?style=flat-square" alt="REST API" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h4><a href="https://github.com/moeen-dev/chat-realtime">💬 Realtime Chat with ChatGPT</a></h4>
+      <p>Real-time chat application with ChatGPT integration.</p>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+      <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
+      <img src="https://img.shields.io/badge/Realtime-0e75b6?style=flat-square" alt="Realtime" />
+    </td>
+    <td valign="top" width="50%">
+      <h4><a href="https://github.com/moeen-dev/foodmart_eshop_project">🛒 FoodMart E-Shop</a></h4>
+      <p>Single-vendor e-commerce website built with PHP &amp; Laravel.</p>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/E--Commerce-0e75b6?style=flat-square" alt="E-Commerce" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h4><a href="https://github.com/moeen-dev/socialite-demo">🔑 Laravel Socialite Login</a></h4>
+      <p>Social login (OAuth) implementation with Laravel Socialite.</p>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+      <img src="https://img.shields.io/badge/OAuth-0e75b6?style=flat-square" alt="OAuth" />
+    </td>
+    <td valign="top" width="50%">
+      <h4><a href="https://github.com/moeen-dev/hotelsalbanian">🏨 Vila Korani Hotel Website</a></h4>
+      <p>Responsive, data-driven demo website for a boutique hotel in Tirana, Albania — booking estimates, room selection, gallery lightbox and light/dark mode.</p>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+    </td>
+  </tr>
+</table>
 
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=moeen-dev&hide_border=true&theme=transparent&ring=0e75b6&fire=0e75b6&currStreakLabel=0e75b6&sideLabels=7a7a7a&dates=7a7a7a&currStreakNum=7a7a7a&sideNums=7a7a7a" alt="GitHub Streak" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=moeen-dev&layout=compact&hide_border=true&theme=transparent&title_color=0e75b6&text_color=7a7a7a&langs_count=6" alt="Top Languages" />
-  <br /><br />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=moeen-dev&bg_color=00000000&color=7a7a7a&line=0e75b6&point=1cb5e0&area=true&area_color=0e75b6&hide_border=true" alt="Contribution Graph" />
-</div>
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=moeen-dev&theme=radical&no-frame=true&no-bg=true&margin-w=15&column=7" alt="GitHub Trophies" />
-</div>
-
----
+<p align="right"><a href="https://github.com/moeen-dev?tab=repositories">See all repositories →</a></p>
 
 ## 🔐 Engineering Principles
 
@@ -132,7 +172,7 @@ I design and build **backend systems that power real-world applications and busi
 
 class SoftwareEngineer
 {
-    public string $name = 'Moeen Uddin';
+    public string $name = 'Md Moeen Uddin';
     public string $role = 'PHP & Laravel Backend Developer';
 
     public array $principles = [
@@ -150,14 +190,12 @@ class SoftwareEngineer
 }
 ```
 
----
+<br />
 
-<div align="center">
+## 📫 Let's Connect
 
-### 🤝 Let's Build Something Together
+Have a project, an API to build or a backend to scale? I'm always happy to talk tech — the best way to reach me is **[LinkedIn](https://linkedin.com/in/mdmoeenuddinn)**.
 
-Have a project, an API to build or a backend to scale? Reach out on [LinkedIn](https://linkedin.com/in/mdmoeenuddinn) — I'm always happy to talk tech.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1cb5e0,100:0e75b6&height=120&section=footer" width="100%" alt="footer" />
-
-</div>
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" />
+</p>

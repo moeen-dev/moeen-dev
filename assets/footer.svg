@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Thanks for visiting">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#0d2238"/>
+      <stop offset="1" stop-color="#0e3a5c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1cb5e0"/>
+      <stop offset="1" stop-color="#4f8cff"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="110" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="110" fill="url(#bg)"/>
+    <rect width="1200" height="4" fill="url(#accent)"/>
+  </g>
+  <text x="600" y="54" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Thanks for visiting!</text>
+  <text x="600" y="82" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#8fa3bb">Building secure, scalable and high-performance web applications.</text>
+</svg>
