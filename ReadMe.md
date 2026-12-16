@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Md Moeen Uddin — PHP & Laravel Backend Developer" />
+  <img src="./assets/header.svg?v=3" width="100%" alt="Md Moeen Uddin — PHP & Laravel Backend Developer" />
 </p>
 
 <p align="center">
@@ -45,5 +45,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" />
+  <img src="./assets/footer.svg?v=3" width="100%" alt="Thanks for visiting" />
 </p>
